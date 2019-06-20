@@ -3,7 +3,7 @@
 * [[Charles|Player: Charles]]
 * [[Vrash|Player: Vrash]]
 
-## [[Lore|Category-Lore]]
+## Lore
 
 [[https://i.imgur.com/TdLODE5.png|alt=The Sword Coast]]
 
