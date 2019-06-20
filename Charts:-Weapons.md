@@ -1,0 +1,1 @@
+[[http://www.enworld.org/newsimages/weapons.jpg|alt=Weapons]]
