@@ -10,4 +10,4 @@ Tolben is upset that the Redbrands have been allowed to terrorize the town, and 
 ## Family
 
 * [[Trilena Stonehill|Character: Trilena Stonehill]]: Wife
-* [[Pip Stonehill|Character: Pip Stonehill]: Son
+* [[Pip Stonehill|Character: Pip Stonehill]]: Son
