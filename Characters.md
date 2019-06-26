@@ -14,6 +14,7 @@
 
 ## [[Phandalin|Place: Phandalin]]
 
+#### Individuals
 * [[Toblen Stonehill|Character: Toblen Stonehill]]: Innkeeper
 * [[Elmar Barthen|Character: Elmar Barthen]]: Owns trading post; owes money to the party for wagon delivery.
 * [[Daran Edermath|Character: Daran Edermath]]: Member of the Order of the Gauntlet, farmer, orchard keeper.
@@ -29,4 +30,5 @@
 * [[Sildar Hallwinter|Character: Sildar Hallwinter]]: Member of the Lords' Alliance. Companion of [[Gundren Rockseeker|Character: Gundren Rockseeker]]
   * Has two quests for the party.
 
+#### Groups
 * [[Redbrands|Group: Redbrands]]: Bandits and ruffians that are accosting the frontier town Phandalin.
