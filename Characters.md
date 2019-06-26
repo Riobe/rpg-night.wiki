@@ -16,7 +16,7 @@
 
 * [[Toblen Stonehill|Character: Toblen Stonehill]]: Innkeeper
 * [[Elmar Barthen|Character: Elmar Barthen]]: Owns trading post; owes money to the party for wagon delivery.
-* [[Daran Edermath|Character: Daran Edermath]]: Member of the Order of the Gauntlet
+* [[Daran Edermath|Character: Daran Edermath]]: Member of the Order of the Gauntlet, farmer, orchard keeper.
   * Has a quest for party.
 * [[Linene Graywind|Character: Linene Graywind]]: Runs a trading post and offers a reward for retrieving her supplies.
 * [[Halia Thornton|Character: Halia Thornton]]: Member of the Zhentarim.
