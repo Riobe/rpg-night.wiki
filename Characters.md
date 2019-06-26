@@ -12,7 +12,7 @@
 
 # Location NPC's
 
-## Phandalin
+## [[Phandalin|Place: Phandalin]]
 
 * [[Toblen Stonehill|Character: Toblen Stonehill]]: Innkeeper
 * [[Elmar Barthen|Character: Elmar Barthen]]: Owns trading post; owes money to the party for wagon delivery.
@@ -28,3 +28,5 @@
   * Has a quest for the party.
 * [[Sildar Hallwinter|Character: Sildar Hallwinter]]: Member of the Lords' Alliance. Companion of [[Gundren Rockseeker|Character: Gundren Rockseeker]]
   * Has two quests for the party.
+
+* [[Redbrands|Group: Redbrands]]: Bandits and ruffians that are accosting the frontier town Phandalin.
