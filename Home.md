@@ -11,3 +11,4 @@ The world is that of the Forgotten Realms on [Toril](https://forgottenrealms.fan
 
 ## Sessions
 * 1 - [[To Phandalin!|Session-0001]]
+* 1 - [[Morbid Art|Session-0002]]
