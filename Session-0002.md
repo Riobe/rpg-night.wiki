@@ -5,6 +5,7 @@ _Estimated_
 **Players**:
 * Chad ([[Ascian|Player: Ascian]])
 * Charlie ([[Charles|Player: Charles]])
+  * [[Jack|Character: Jack]]
 * Justin ([[Vrash|Player: Vrash]])
   * [[Nasha|Character: Nasha]]
 
@@ -81,6 +82,9 @@ _Estimated_
 
 #### Individuals
 * [[Elmar Barthen|Character: Elmar Barthen]]
+* [[Tolben Stonehill|Character: Tolben Stonehill]]
+* [[Grista Giantblood|Character: Grista Giantblood]]
+* [[Zar Lumask|Character: Zar Lumask]] (Tortured Guy)
 
 #### Individuals
 * [[The Redbrands|Group: Redbrands]]
@@ -90,3 +94,4 @@ _Estimated_
 * [[Phandalin|Place: Phandalin]]
 * [[Stonehill Inn|Place: Phandalin: Stonehill Inn]]
 * [[Barthen's Provisions|Place: Phandalin: Barthen's Provisions]]
+* [[The Sleeping Giant tap room|Place: Phandalin: The Sleeping Giant]]
