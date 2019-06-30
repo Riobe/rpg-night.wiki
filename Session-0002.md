@@ -81,17 +81,18 @@ _Estimated_
 ## NPCs
 
 #### Individuals
-* [[Elmar Barthen|Character: Elmar Barthen]]
-* [[Tolben Stonehill|Character: Tolben Stonehill]]
-* [[Grista Giantblood|Character: Grista Giantblood]]
+* [[Elmar Barthen|Character: Elmar Barthen]] (General Goods)
+* [[Tolben Stonehill|Character: Tolben Stonehill]] (Stonehill Inn)
+* [[Grista Giantblood|Character: Grista Giantblood]] (Sleeping Giant owner)
 * [[Zar Lumask|Character: Zar Lumask]] (Tortured Guy)
+* [[Iarno "Glasstaff" Albrek|Character: Iarno "Glasstaff" Albrek]] (Redbrand Leader)
 
-#### Individuals
+#### Groups
 * [[The Redbrands|Group: Redbrands]]
 
 ## Places
 
 * [[Phandalin|Place: Phandalin]]
-* [[Stonehill Inn|Place: Phandalin: Stonehill Inn]]
-* [[Barthen's Provisions|Place: Phandalin: Barthen's Provisions]]
-* [[The Sleeping Giant tap room|Place: Phandalin: The Sleeping Giant]]
+  * [[Stonehill Inn|Place: Phandalin: Stonehill Inn]]
+  * [[Barthen's Provisions|Place: Phandalin: Barthen's Provisions]]
+  * [[The Sleeping Giant tap room|Place: Phandalin: The Sleeping Giant]]
