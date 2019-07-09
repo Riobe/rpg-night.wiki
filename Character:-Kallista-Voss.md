@@ -28,3 +28,7 @@ Eventually, as her magical gifts began to manifest, she found herself in a situa
 Kallista used her influence over her foster parents to start her own black market dealings in Waterdeep. As she began to come into money, she still worked with Errias, who had now become her partner. His knowledge of the streets and underworld, and ability to stay unnoticed was invaluable to her. She began to save money, intent on building power and was eventually able to acquire her own ship through a bit of money and some well played charmed betting and swordplay. She maintains her black market dealings, but now also takes to the seas. She is known as "The Devil's Smile" smile because people remember seeing it before she uses her influence (Command, Suggestion, or the ilk) to make them do something that made them take the fall for her. She'proven surprisingly slippery to pin anything on.
 
 Finding herself naturally skilled at being a captain, and always able to find fools to work for her, she has excelled at pirating, smuggling, and other endeavors. She has recently acquired a second ship that she has put Errias in charge of. With the beginning of a fleet, her black market contacts, a beginning horde of resources.
+
+## Crew
+
+* First Mate of Primary Ship: [[Wudaar Fonkudear|Character: Wudaar Fonkudear]]
