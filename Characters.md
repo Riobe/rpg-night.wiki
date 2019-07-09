@@ -9,6 +9,7 @@
 # Villains
 
 * [[Kallista "The Devil's Smile" Voss|Character: Kallista Voss]]
+  * Crew: [[Wudaar Fonkudear|Character: Wudaar Fonkudear]]
 
 # Location NPC's
 
